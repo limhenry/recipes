@@ -17,4 +17,4 @@
 
 ## Photos
 
-![Pork Belly](../assets/baking/banana-cake.jpeg)
+![Banana cake](../assets/baking/banana-cake.jpeg)
